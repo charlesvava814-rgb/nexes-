@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>NEXUS feed check</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; background: #0b0f1a; color: #dfe6f5; margin: 0; padding: 16px; }
+  h1 { font-size: 18px; margin: 0 0 6px; }
+  p { margin: 4px 0 12px; color: #9fb0d0; }
+  button { background: #00e5ff; color: #001018; border: 0; border-radius: 6px; padding: 8px 14px; font-weight: 700; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  table { border-collapse: collapse; width: 100%; margin-top: 14px; }
+  th, td { border-bottom: 1px solid #1d2740; padding: 6px 8px; text-align: left; vertical-align: top; }
+  .ok { color: #5dffa0; } .bad { color: #ff7a7a; }
+  #summary { margin-top: 12px; font-weight: 700; }
+  .wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>NEXUS feed check</h1>
+<p>Tests every news feed through each proxy the site uses, from <b>this browser</b>, the same way the site loads them.
+It shows exactly which feed fails, with which proxy, and why (HTTP code, timeout, not RSS).</p>
+<button id="run">Run check</button>
+<div id="summary"></div>
+<div class="wrap"><table id="out" hidden><thead></thead><tbody></tbody></table></div>
+
+<script src="js/utils.js"></script>
+<script src="js/news-sources.js"></script>
+<script>
+(function () {
+    const { RSS_SOURCES, RSS_PROXIES, tryProxy } = window.Nexus.newsSources;
+    const table = document.getElementById("out");
+    const button = document.getElementById("run");
+    const summary = document.getElementById("summary");
+
+    function cell(r) {
+        const td = document.createElement("td");
+        td.className = r.ok ? "ok" : "bad";
+        td.textContent = r.ok
+            ? `OK: ${r.items.length} items, ${Math.round((r.bytes || 0) / 1024)} KB, ${r.ms} ms`
+            : `FAILED: ${r.error}${r.status ? " (HTTP " + r.status + ")" : ""}, ${r.ms} ms`;
+        return td;
+    }
+
+    button.addEventListener("click", async () => {
+        button.disabled = true;
+        table.hidden = false;
+        table.tHead.innerHTML = "<tr><th>Feed</th>" + RSS_PROXIES.map(p => `<th>via ${p.name}</th>`).join("") + "</tr>";
+        const body = table.tBodies[0];
+        body.innerHTML = "";
+        let done = 0, readable = 0;
+        summary.textContent = "Checking...";
+
+        const rows = RSS_SOURCES.map(source => {
+            const tr = document.createElement("tr");
+            tr.innerHTML = `<td>${source.name}</td>` + RSS_PROXIES.map(() => "<td>waiting...</td>").join("");
+            body.appendChild(tr);
+            return tr;
+        });
+
+        let next = 0;
+        async function worker() {
+            while (next < RSS_SOURCES.length) {
+                const i = next++;
+                const results = [];
+                for (let p = 0; p < RSS_PROXIES.length; p++) {
+                    const r = await tryProxy(RSS_SOURCES[i], RSS_PROXIES[p], 12000);
+                    results.push(r);
+                    rows[i].children[p + 1].replaceWith(cell(r));
+                }
+                done++;
+                if (results.some(r => r.ok)) readable++;
+                summary.textContent = `${done} of ${RSS_SOURCES.length} checked, ${readable} readable through at least one proxy`;
+            }
+        }
+        await Promise.all([worker(), worker(), worker(), worker()]);
+        summary.textContent = `Finished: ${readable} of ${RSS_SOURCES.length} feeds are readable through at least one proxy.`;
+        button.disabled = false;
+    });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+/* ============================================================
+   DOG RUNNER 3D  (every rule below is scoped to #dogRunner)
+   ============================================================ */
+
+/* NEXUS resets margin/padding/line-height globally; restore the browser
+   defaults inside the game so it renders exactly as it was designed. */
+#dogRunner{line-height:normal}
+#dogRunner h1{margin:.67em 0}
+#dogRunner h2{margin:.83em 0}
+#dogRunner h3{margin:1em 0}
+#dogRunner p{margin:1em 0}
+#dogRunner ol,#dogRunner ul{margin:1em 0;padding-left:40px}
+
+#dogRunner *{box-sizing:border-box}
+#dogRunner{margin:0;padding:14px;background:#101820;color:#fff;font-family:Arial,sans-serif;text-align:center}
+#dogRunner .page{display:none;max-width:1100px;margin:auto}
+#dogRunner .page.active{display:block}
+#dogRunner h1,
+#dogRunner h2{color:#39ff14;letter-spacing:1px}
+#dogRunner .muted{color:#aaa}
+#dogRunner .home-header{margin:25px 0}
+#dogRunner .home-header h1{font-size:clamp(34px,7vw,58px);letter-spacing:4px}
+#dogRunner .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:13px;max-width:950px;margin:24px auto}
+#dogRunner .card,
+#dogRunner .panel,
+#dogRunner .item{background:#1c2b36;border:1px solid #40596a;border-radius:13px;padding:17px}
+#dogRunner .card{cursor:pointer;transition:.18s}
+#dogRunner .card:hover{border-color:#39ff14;transform:translateY(-3px);background:#263b49}
+#dogRunner .card .icon{font-size:35px}
+#dogRunner .card h3{color:#39ff14;margin:8px 0}
+#dogRunner .card p{font-size:13px;color:#bbb}
+#dogRunner button,
+#dogRunner select{border:0;border-radius:8px;padding:11px 16px;background:#39ff14;color:#071006;font-weight:bold;cursor:pointer;margin:4px}
+#dogRunner button:hover{background:#b6ff9e}
+#dogRunner button:disabled{opacity:.45;cursor:default}
+#dogRunner .back{background:#344c5c;color:white}
+#dogRunner .panel{max-width:850px;margin:18px auto}
+#dogRunner .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;align-items:center}
+#dogRunner canvas{display:block;width:100%;background:#8ed6ff;border:3px solid white;border-radius:12px}
+#dogRunner .game-wrap{position:relative}
+#dogRunner .stats{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:12px;font-size:17px}
+#dogRunner .controls{margin:12px}
+#dogRunner .controls button{min-width:110px}
+#dogRunner .top-controls{position:absolute;top:9px;left:9px;z-index:2}
+#dogRunner .top-controls button{background:#101820;color:white;border:1px solid white;border-radius:50%;width:42px;height:42px;padding:0;font-size:20px}
+#dogRunner .shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+#dogRunner .item .emoji{font-size:38px}
+#dogRunner .item p{color:#bbb;font-size:13px}
+#dogRunner .bar{height:12px;background:#334653;border-radius:10px;overflow:hidden;margin:8px}
+#dogRunner .bar span{display:block;height:100%;background:#39ff14;width:0}
+#dogRunner #notice{min-height:25px;color:#ffe066;font-weight:bold}
+#dogRunner label{color:#ddd}
+#dogRunner input[type=range]{width:170px}
+#dogRunner small{color:#aaa}
+#dogRunner .list{text-align:left;max-width:550px;margin:auto}
+#dogRunner .list li{padding:8px;border-bottom:1px solid #344c5c}
+@media (max-width:600px){
+#dogRunner{padding:8px}
+#dogRunner .stats{font-size:14px;gap:9px}
+#dogRunner .panel{padding:12px}
+}
+#dogRunner button,
+#dogRunner select{font-family:inherit}
+#dogRunner button,
+#dogRunner .card{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#dogRunner #hearts,
+#dogRunner .touch-only{display:none}
+@media (max-width:700px){
+#dogRunner .home-header{margin:12px 0}
+#dogRunner .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#dogRunner .card{padding:12px 7px}
+#dogRunner .card h3{font-size:14px}
+#dogRunner .card p{font-size:11px;margin:4px 0}
+#dogRunner .shop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#dogRunner .item{padding:10px}
+#dogRunner button{min-height:44px}
+}
+#dogRunner.touch .touch-only{display:block}
+#dogRunner.touch.playing{overscroll-behavior:none}
+#dogRunner.touch #gamePage.active{position:fixed;inset:0;max-width:none;display:flex;flex-direction:column;gap:6px;background:#101820;
+ padding:max(6px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));
+ touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#dogRunner.touch #gamePage>h1,
+#dogRunner.touch #gamePage>.row,
+#dogRunner.touch #gamePage>.muted:not(.touch-only){display:none}
+#dogRunner.touch #gamePage>.back{position:absolute;z-index:5;top:max(6px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right));margin:0;padding:0 12px;height:44px}
+#dogRunner.touch .stats{margin:0;min-height:44px;align-items:center;justify-content:flex-start;gap:12px;padding-right:210px;column-gap:10px;row-gap:2px;font-size:15px}
+#dogRunner.touch .stats span:nth-child(3),
+#dogRunner.touch .stats span:nth-child(6){display:none}
+#dogRunner.touch #hearts{display:inline}
+#dogRunner.touch .game-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+#dogRunner.touch canvas{width:auto;border-width:2px;touch-action:none}
+#dogRunner.touch .top-controls{position:fixed;top:max(6px,env(safe-area-inset-top));left:auto;right:calc(max(8px,env(safe-area-inset-right)) + 96px)}
+#dogRunner.touch.over #gamePage>.touch-only,
+#dogRunner.touch.over #notice{visibility:hidden}
+#dogRunner.touch .top-controls button{width:44px;height:44px;min-height:0;margin:0 6px 0 0;background:rgba(16,24,32,.7)}
+#dogRunner.touch #notice{margin:0;min-height:20px;font-size:14px}
+#dogRunner.touch #gamePage>.touch-only{margin:0;font-size:14px}
+#dogRunner.touch #gamePage #shootBtn{position:absolute;z-index:6;right:max(16px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));
+ width:112px;height:112px;font-size:20px;border-radius:50%;border:3px solid white;margin:0;touch-action:none}
+#dogRunner.touch.over #gamePage #shootBtn{display:none}
+#dogRunner.touch #gamePage>#endControls:not([hidden]){display:flex;position:absolute;z-index:7;left:0;right:0;bottom:max(24px,env(safe-area-inset-bottom))}
+#dogRunner.touch #endControls button{min-height:60px;min-width:100px;font-size:17px;margin:0}
+#dogRunner.touch #nextBtn[hidden]{display:none}
+#dogRunner .stars{color:#ffe066!important;font-size:20px!important;margin:6px}
+#dogRunner #barkBtn:not(.ready){opacity:.5}
+#dogRunner.touch #gamePage #barkBtn{position:absolute;z-index:6;width:82px;height:82px;border-radius:50%;border:3px solid white;margin:0;padding:2px;font-size:13px;background:#ffd21f;touch-action:none;right:150px;bottom:max(38px,env(safe-area-inset-bottom))}
+#dogRunner.touch.over #gamePage #barkBtn{display:none}
+@media (orientation:landscape){
+#dogRunner.touch #gamePage #barkBtn{right:max(31px,env(safe-area-inset-right));bottom:calc(max(24px,env(safe-area-inset-bottom)) + 126px)}
+}
+#dogRunner.touch #gamePage #shootBtn:active{transform:scale(.93);background:#b6ff9e}
+@media (orientation:portrait){
+#dogRunner.touch #gamePage.active{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
+}
+@media (orientation:landscape){
+#dogRunner.touch #gamePage>.touch-only{display:none}
+#dogRunner.touch .game-wrap{margin-right:128px}
+}
+#dogRunner .item canvas.preview{width:110px;height:auto;aspect-ratio:130/105;border:0;background:#8ed6ff;margin:0 auto 6px;border-radius:10px}
+#dogRunner .new{color:#ffe066;font-size:11px;font-weight:bold}
+#dogRunner .game-wrap{position:relative}
+#dogRunner #gl3d{position:absolute;pointer-events:none;z-index:0;border-radius:8px}
+#dogRunner #game{position:relative;z-index:1}
+#dogRunner #game.three{background:transparent}
+#dogRunner .lanebtn{display:none}
+#dogRunner.back3d .lanebtn{display:inline-block}
+#dogRunner.back3d #slideBtn,
+#dogRunner.back3d .controls button[data-dr-click="airDash"]{display:none}
+#dogRunner.back3d #game{border-color:transparent}
+@media (orientation:portrait){
+#dogRunner.touch.back3d #gamePage.active{padding-bottom:max(8px,env(safe-area-inset-bottom))}
+#dogRunner.touch.back3d #gamePage>.touch-only{font-size:12px}
+#dogRunner.touch.back3d #gamePage #shootBtn{opacity:.9}
+#dogRunner.touch.back3d #gamePage #barkBtn{right:auto;left:18px;bottom:max(70px,env(safe-area-inset-bottom))}
+#dogRunner.touch.back3d #gamePage>.touch-only,
+#dogRunner.touch.back3d #notice{order:-1}
+#dogRunner.touch.back3d .stats{order:-2}
+}
+#dogRunner #hearts{display:inline!important}
+#dogRunner label:has(#speed),
+#dogRunner #speed,
+#dogRunner #setSpeed,
+#dogRunner label:has(#setSpeed){display:none!important}
+#dogRunner{background:radial-gradient(circle at 50% -10%,#2b4a78,#101820 55%) fixed}
+#dogRunner .home-header h1{color:#c8ff3d;text-shadow:0 3px 0 #1d6b12,0 0 22px rgba(57,255,20,.45)}
+#dogRunner #hero{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;max-width:700px;margin:14px auto;padding:14px;border-radius:22px;background:linear-gradient(135deg,#27508a,#5b2a86);border:2px solid rgba(255,255,255,.25);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+#dogRunner #heroDog canvas{display:block;width:min(260px,70vw);height:auto;border-radius:16px;border:3px solid rgba(255,255,255,.8)}
+#dogRunner .heroSide{display:flex;flex-direction:column;gap:6px;min-width:220px}
+#dogRunner .heroSide h2{margin:0;color:#fff36b}
+#dogRunner .heroSide p{margin:0 0 4px;color:#e6e9ff}
+#dogRunner #bigPlay{font-size:24px;padding:16px;border-radius:40px;background:linear-gradient(#ffe84d,#ff9f1a);box-shadow:0 5px 0 #a85b00;animation:dr-pulse 1.4s ease-in-out infinite}
+#dogRunner #bigLevel{border-radius:30px;font-size:17px}
+@keyframes dr-pulse{50%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){
+#dogRunner #bigPlay{animation:none}
+}
+#dogRunner .card{background:linear-gradient(160deg,#2a4157,#182530);box-shadow:0 5px 14px rgba(0,0,0,.35)}
+#dogRunner.crashing #endControls,
+#dogRunner.crashing #notice{visibility:hidden}
+
+/* full-screen play on touch devices sits above the NEXUS layout */
+#dogRunner.touch #gamePage.active{z-index:2000}
+

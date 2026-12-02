@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS — The Future of News</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/games-hub.css">
+    <link rel="stylesheet" href="games/dog-runner/dog-runner.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <h1 class="logo">NEXUS<span>.</span></h1>
+
+            <nav>
+                <a href="#" class="nav-link active">⌂ Home</a>
+                <a href="#" class="nav-link">⌕ Explore</a>
+                <a href="#" class="nav-link">🔥 Trending</a>
+                <a href="#" class="nav-link">🔖 Bookmarks</a>
+                <a href="#" class="nav-link">🎮 Games</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <span>YOUR WORLD. YOUR NEWS.</span>
+                <p>Version 1.0</p>
+            </div>
+        </aside>
+
+        <!-- MAIN FEED -->
+        <main class="feed">
+
+            <header class="topbar">
+                <div>
+                    <h2>Discover</h2>
+                    <p>Your window into the world.</p>
+                </div>
+                <div class="profile">C</div>
+            </header>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" placeholder="Search stories, topics, ideas...">
+            </div>
+
+            <section class="welcome">
+                <span class="live"><span></span> LIVE FEED</span>
+                <h1>Stay curious.<br><span>Stay informed.</span></h1>
+                <p>Explore what's happening around the world.</p>
+            </section>
+
+            <div class="feed-heading">
+                <h2 id="feed-title">Latest Stories</h2>
+                <span id="feed-hint">POWERED BY HACKER NEWS</span>
+            </div>
+
+            <!-- FEED MODE: PERSONAL / GLOBAL switch and the interest picker, both built by js/modes.js -->
+            <div id="mode-bar" class="mode-bar">
+                <div class="mode-switch" role="group" aria-label="Feed mode"></div>
+            </div>
+
+            <!-- PERSONAL FEED HEADER: what you follow, how many stories, and Edit (shown in Personal mode only) -->
+            <div id="personal-summary" class="personal-summary" hidden>
+                <div class="following">
+                    <span class="following-label">Following</span>
+                    <div class="following-pills"></div>
+                </div>
+                <div class="personal-summary-side">
+                    <span class="personal-count"></span>
+                    <button type="button" id="edit-interests" class="mode-edit">⚙ Edit interests</button>
+                </div>
+            </div>
+
+            <section id="interest-panel" class="interest-panel" aria-labelledby="interest-title" hidden></section>
+
+            <section id="news-feed">
+                <p class="loading">Loading stories...</p>
+            </section>
+
+            <!-- GAMES SECTION -->
+            <section id="games-view" aria-label="Games">
+
+                <!-- game picker (cards are rendered by script.js from the GAMES list) -->
+                <div id="games-hub"></div>
+
+                <!-- DOG RUNNER 3D: its screens are injected here by games/dog-runner/markup.js; the game starts on first Play -->
+                <div id="game-stage-dog-runner" class="game-stage" hidden></div>
+
+            </section>
+
+        </main>
+
+        <!-- RIGHT PANEL -->
+        <aside class="right-panel">
+
+            <div class="panel-card">
+                <h3>YOUR UNIVERSE</h3>
+                <p>Discover stories that matter.</p>
+                <div class="stat">
+                    <strong>∞</strong>
+                    <span>Possibilities to explore</span>
+                </div>
+            </div>
+
+            <div class="panel-card">
+                <h3>ABOUT NEXUS</h3>
+                <p>A new way to discover what's happening in technology and the world.</p>
+            </div>
+
+            <div class="footer">
+                Made with curiosity. © 2026 NEXUS
+            </div>
+
+        </aside>
+
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/news-sources.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/personal.js"></script>
+    <script src="js/feed.js"></script>
+    <script src="games/dog-runner/markup.js"></script>
+    <script src="games/dog-runner/game.js"></script>
+    <script src="js/games-hub.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/modes.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
