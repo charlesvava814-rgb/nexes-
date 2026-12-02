@@ -1,0 +1,20 @@
+{
+  "name": "nexus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXUS news site with the Dog Runner game. No build step: edit files and refresh the browser.",
+  "scripts": {
+    "test": "node tests/run.js",
+    "test:behaviour": "node tests/run.js --skip-visual",
+    "test:record": "node tests/run.js --record",
+    "serve": "node -e \"require('./tests/server').startServer(require('path').join(process.cwd(),'site')).then(s=>console.log('NEXUS running at '+s.url))\"",
+    "test:sources": "node tests/sources.js",
+    "test:rss": "node tests/rss-loading.js",
+    "test:topics": "node tests/topics.js",
+    "test:latest": "node tests/latest.js",
+    "test:modes": "node tests/modes.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

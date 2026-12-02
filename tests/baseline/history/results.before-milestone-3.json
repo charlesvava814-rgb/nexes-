@@ -1,0 +1,780 @@
+{
+  "recordedAgainst": "nexus-project",
+  "checks": 31,
+  "results": {
+    "news/initial-render": {
+      "count": 20,
+      "first5": [
+        {
+          "source": "news.example.org",
+          "time": "Just now",
+          "title": "GDELT headline one \u2197",
+          "byline": "Posted by Example \u00b7 0 points \u00b7 0 comments",
+          "links": [
+            "Read Original Story \u2197 > https://news.example.org/g/1"
+          ],
+          "like": "\ud83e\udd0d Like",
+          "comments": "\ud83d\udcac Comments (0)",
+          "save": "\ud83d\udd16 Save"
+        },
+        {
+          "source": "news.example.org",
+          "time": "Just now",
+          "title": "GDELT headline two \u2197",
+          "byline": "Posted by News Desk \u00b7 0 points \u00b7 0 comments",
+          "links": [
+            "Read Original Story \u2197 > https://news.example.org/g/2"
+          ],
+          "like": "\ud83e\udd0d Like",
+          "comments": "\ud83d\udcac Comments (0)",
+          "save": "\ud83d\udd16 Save"
+        },
+        {
+          "source": "world.example.org",
+          "time": "Just now",
+          "title": "GDELT headline three \u2197",
+          "byline": "Posted by News Desk \u00b7 0 points \u00b7 0 comments",
+          "links": [
+            "Read Original Story \u2197 > https://news.example.org/g/3"
+          ],
+          "like": "\ud83e\udd0d Like",
+          "comments": "\ud83d\udcac Comments (0)",
+          "save": "\ud83d\udd16 Save"
+        },
+        {
+          "source": "world.example.org",
+          "time": "Just now",
+          "title": "GDELT headline four \u2197",
+          "byline": "Posted by News Desk \u00b7 0 points \u00b7 0 comments",
+          "links": [
+            "Read Original Story \u2197 > https://news.example.org/g/4"
+          ],
+          "like": "\ud83e\udd0d Like",
+          "comments": "\ud83d\udcac Comments (0)",
+          "save": "\ud83d\udd16 Save"
+        },
+        {
+          "source": "hindi.example.org",
+          "time": "Just now",
+          "title": "\u0938\u0941\u092a\u094d\u0930\u0940\u092e \u0915\u094b\u0930\u094d\u091f \u0915\u093e \u092b\u0948\u0938\u0932\u093e \u2197",
+          "byline": "Posted by News Desk \u00b7 0 points \u00b7 0 comments",
+          "links": [
+            "Read Original Story \u2197 > https://news.example.org/g/5"
+          ],
+          "like": "\ud83e\udd0d Like",
+          "comments": "\ud83d\udcac Comments (0)",
+          "save": "\ud83d\udd16 Save"
+        }
+      ],
+      "loadMoreText": "Load More News \u2193",
+      "loadingTextGone": false,
+      "jsErrors": 0
+    },
+    "news/sources-merge-dedupe-sort": {
+      "total": 65,
+      "bySource": {
+        "news.example.org": 2,
+        "world.example.org": 2,
+        "hindi.example.org": 1,
+        "Hacker News": 58,
+        "BBC News": 2
+      },
+      "dupTitleRemoved": true,
+      "dupUrlRemoved": true,
+      "crossSourceDupKept": [],
+      "devanagariTitlesSurviving": 1,
+      "titlesNewestFirst": [
+        "GDELT headline one \u2197 | Just now",
+        "GDELT headline two \u2197 | Just now",
+        "GDELT headline three \u2197 | Just now",
+        "GDELT headline four \u2197 | Just now",
+        "\u0938\u0941\u092a\u094d\u0930\u0940\u092e \u0915\u094b\u0930\u094d\u091f \u0915\u093e \u092b\u0948\u0938\u0932\u093e \u2197 | Just now",
+        "Mock story 1 \u2197 | 10m ago",
+        "Mock story 2 \u2197 | 20m ago",
+        "Mock story 3 \u2197 | 30m ago",
+        "BBC mock item 1 \u2197 | 30m ago",
+        "Mock story 4 \u2197 | 40m ago",
+        "Mock story 5 \u2197 | 50m ago",
+        "Mock story 6 \u2197 | 1h ago"
+      ],
+      "endButtonText": "You've reached the end of loaded news",
+      "requests": {
+        "hnTop": 1,
+        "hnItems": 60,
+        "gdelt": 1,
+        "rss": 5
+      },
+      "jsErrors": 0
+    },
+    "news/batches-load-more-and-infinite-scroll": {
+      "initial": 20,
+      "afterLoadMoreClick": 40,
+      "afterInfiniteScroll": 60,
+      "jsErrors": 0
+    },
+    "news/source-failures": {
+      "hnOnlyCount": 20,
+      "hnOnlyJsErrors": 0,
+      "allFailMessage": "No news sources responded. Please try again.",
+      "allFailJsErrors": 0
+    },
+    "news/headline-click-opens-original": {
+      "opens": [
+        [
+          "https://news.example.org/g/1",
+          "_blank",
+          "noopener,noreferrer"
+        ]
+      ],
+      "noUrlHeadlineHasDataUrl": [
+        false
+      ],
+      "jsErrors": 0
+    },
+    "news/auto-refresh-timer": {
+      "intervalDelays": [
+        300000
+      ],
+      "refreshedOnHome": 1,
+      "refreshedOnTrending": 0,
+      "refreshedInGames": 0,
+      "jsErrors": 0
+    },
+    "social/like": {
+      "afterLike": [
+        "\ud83e\udd0d Like",
+        "\u2764\ufe0f Liked",
+        "\ud83e\udd0d Like"
+      ],
+      "stored": "{\"gdelt-1-https://news.example.org/g/2\":true}",
+      "afterReload": [
+        "\ud83e\udd0d Like",
+        "\u2764\ufe0f Liked",
+        "\ud83e\udd0d Like"
+      ],
+      "afterUnlike": [
+        "\ud83e\udd0d Like",
+        "\ud83e\udd0d Like",
+        "\ud83e\udd0d Like"
+      ],
+      "storedAfterUnlike": "{\"gdelt-1-https://news.example.org/g/2\":false}",
+      "jsErrors": 0
+    },
+    "social/bookmark": {
+      "stored": "[\"gdelt-0-https://news.example.org/g/1\",\"gdelt-2-https://news.example.org/g/3\"]",
+      "buttons": [
+        "\ud83d\udd16 Saved",
+        "\ud83d\udd16 Save",
+        "\ud83d\udd16 Saved"
+      ],
+      "bookmarksView": [
+        "GDELT headline one \u2197",
+        "GDELT headline three \u2197"
+      ],
+      "bookmarksActive": [
+        "\ud83d\udd16 Bookmarks"
+      ],
+      "bookmarksAfterReload": [
+        "GDELT headline one \u2197",
+        "GDELT headline three \u2197"
+      ],
+      "afterUnsaveInView": [
+        "GDELT headline three \u2197"
+      ],
+      "storedAfterUnsave": "[\"gdelt-2-https://news.example.org/g/3\"]",
+      "jsErrors": 0
+    },
+    "social/comments-and-escaping": {
+      "panelHiddenInitially": true,
+      "panelOpenAfterToggle": true,
+      "panelOpenAfterSubmit": true,
+      "commentTexts": [
+        "First comment",
+        "<img src=x onerror=\"window.__xss=1\"><b>bold</b>"
+      ],
+      "noInjectedElements": 0,
+      "xssExecuted": false,
+      "counter": "\ud83d\udcac Comments (2)",
+      "stored": "{\"gdelt-0-https://news.example.org/g/1\":[\"First comment\",\"<img src=x onerror=\\\"window.__xss=1\\\"><b>bold</b>\"]}",
+      "emptyInputBlockedByRequired": true,
+      "counterAfterReload": "\ud83d\udcac Comments (2)",
+      "jsErrors": 0
+    },
+    "social/current-quirk-like-redraws-feed-and-closes-comments": {
+      "panelStillOpen": false,
+      "draftKept": ""
+    },
+    "social/saved-data-fixture-renders": {
+      "commentTexts": [],
+      "keysAfter": [
+        "nexusBookmarks",
+        "nexusComments",
+        "nexusLikes"
+      ],
+      "jsErrors": 0,
+      "bookmarksView": [
+        "Mock story 3 \u2197",
+        "Mock story 20 \u2197"
+      ]
+    },
+    "nav/modes-and-active-state": {
+      "start": {
+        "active": [
+          "\u2302 Home"
+        ],
+        "count": 20,
+        "title": "Discover"
+      },
+      "Explore": {
+        "active": [
+          "\u2315 Explore"
+        ],
+        "count": 20,
+        "title": "Discover",
+        "first4": [
+          "GDELT headline one \u2197",
+          "GDELT headline two \u2197",
+          "GDELT headline three \u2197",
+          "GDELT headline four \u2197"
+        ],
+        "loadMore": "Load More News \u2193"
+      },
+      "Trending": {
+        "active": [
+          "\ud83d\udd25 Trending"
+        ],
+        "count": 65,
+        "title": "Discover",
+        "first4": [
+          "Mock story 30 \u2197",
+          "Mock story 19 \u2197",
+          "Mock story 49 \u2197",
+          "Mock story 8 \u2197"
+        ],
+        "loadMore": "Load More News \u2193"
+      },
+      "Bookmarks": {
+        "active": [
+          "\ud83d\udd16 Bookmarks"
+        ],
+        "count": 2,
+        "title": "Discover",
+        "first4": [
+          "Mock story 3 \u2197",
+          "Mock story 20 \u2197"
+        ],
+        "loadMore": "Load More News \u2193"
+      },
+      "Home": {
+        "active": [
+          "\u2302 Home"
+        ],
+        "count": 20,
+        "title": "Discover",
+        "first4": [
+          "GDELT headline one \u2197",
+          "GDELT headline two \u2197",
+          "GDELT headline three \u2197",
+          "GDELT headline four \u2197"
+        ],
+        "loadMore": "Load More News \u2193"
+      },
+      "categoryLinks": [
+        "\ud83c\udf0d World > #",
+        "\ud83e\udd16 Technology > #",
+        "\ud83d\udcb0 Business > #",
+        "\ud83d\udd2c Science > #",
+        "\ud83c\udfae Gaming > #"
+      ],
+      "navLinks": [
+        "\u2302 Home",
+        "\u2315 Explore",
+        "\ud83d\udd25 Trending",
+        "\ud83d\udd16 Bookmarks",
+        "\ud83c\udfae Games"
+      ],
+      "jsErrors": 0
+    },
+    "search/filters-and-clear-behaviour": {
+      "byTitle": {
+        "count": 11,
+        "first": "Mock story 1 \u2197"
+      },
+      "byAuthor": {
+        "count": 12,
+        "first": "Mock story 2 \u2197"
+      },
+      "bySource": {
+        "count": 2,
+        "first": "BBC mock item 1 \u2197"
+      },
+      "caseInsensitive": {
+        "count": 1,
+        "first": "Mock story 10 \u2197"
+      },
+      "padded": {
+        "count": 11,
+        "first": "Mock story 2 \u2197"
+      },
+      "none": {
+        "count": 0,
+        "first": "No stories found."
+      },
+      "cleared": {
+        "count": 65,
+        "first": "GDELT headline one \u2197"
+      },
+      "activeAfterSearch": [
+        "\u2302 Home"
+      ],
+      "titleAfterSearch": "Discover",
+      "homeAfterSearchCount": 20,
+      "searchBoxKeptValue": "",
+      "jsErrors": 0
+    },
+    "search/typing-in-box-is-not-hijacked": {
+      "typed": "a b c"
+    },
+    "games/hub-and-section-switching": {
+      "news": {
+        "topbar": "Discover / Your window into the world.",
+        "welcome": true,
+        "heading": true,
+        "feed": true,
+        "loadMore": true,
+        "gamesView": false,
+        "feedClass": "feed",
+        "active": [
+          "\u2302 Home"
+        ]
+      },
+      "hub": {
+        "topbar": "Games / Take a break between headlines.",
+        "welcome": false,
+        "heading": false,
+        "feed": false,
+        "loadMore": false,
+        "gamesView": true,
+        "feedClass": "feed in-games",
+        "active": [
+          "\ud83c\udfae Games"
+        ]
+      },
+      "hubContent": {
+        "heading": "Play 1 GAME",
+        "tiles": [
+          "\ud83d\udc36 Dog Runner 3D Run, jump, shoot and survive. 1000 levels, bosses, unlockable dogs, outfits and worlds. 3D Endless runner 1000 levels Mobile friendly \u25b6 Play"
+        ],
+        "stageHidden": true
+      },
+      "leaveToTrending": {
+        "topbar": "Discover / Your window into the world.",
+        "welcome": true,
+        "heading": true,
+        "feed": true,
+        "loadMore": true,
+        "gamesView": false,
+        "feedClass": "feed",
+        "active": [
+          "\ud83d\udd25 Trending"
+        ]
+      },
+      "leaveToHome": {
+        "topbar": "Discover / Your window into the world.",
+        "welcome": true,
+        "heading": true,
+        "feed": true,
+        "loadMore": true,
+        "gamesView": false,
+        "feedClass": "feed",
+        "active": [
+          "\u2302 Home"
+        ]
+      },
+      "homeCardCount": 20,
+      "jsErrors": 0
+    },
+    "games/search-from-games-returns-to-news": {
+      "gamesViewVisible": false,
+      "active": [
+        "\u2302 Home"
+      ],
+      "count": 11,
+      "topbar": "Discover",
+      "feedClass": "feed"
+    },
+    "games/lifecycle-open-pause-resume-music": {
+      "musicScriptBeforePlay": 0,
+      "afterPlay": {
+        "stageVisible": true,
+        "hubVisible": false,
+        "rootVisible": true,
+        "toolbar": "\u2190 All Games \ud83d\udc36 Dog Runner 3D",
+        "musicScripts": 1,
+        "musicGlobalCleaned": "undefined"
+      },
+      "running": {
+        "pauseBtn": "\u2161",
+        "gamePage": true
+      },
+      "audioStartedWhilePlaying": true,
+      "afterLeave": {
+        "rootVisible": false,
+        "bodyLock": false,
+        "audioStopped": true
+      },
+      "hubAfterReturn": {
+        "hub": true,
+        "stageHidden": true
+      },
+      "resumed": {
+        "musicScripts": 1,
+        "gamePageVisible": true,
+        "pauseBtn": "\u25b6"
+      },
+      "backButton": {
+        "hub": true,
+        "stageHidden": true,
+        "topbar": "Games"
+      },
+      "jsErrors": 0,
+      "menuMusicStarted": true,
+      "menuMusicStoppedOnLeave": true,
+      "menuJsErrors": 0
+    },
+    "games/keyboard-is-not-hijacked": {
+      "newsSpace": false,
+      "newsArrowUp": false,
+      "gameHomeSpace": false,
+      "runningSpace": true,
+      "runningArrowDown": true,
+      "searchInputWhileGameOpen": false,
+      "newsAfterLeaving": false
+    },
+    "game/home-screen": {
+      "title": "\ud83d\udc36 DOG RUNNER",
+      "tagline": "Run. Jump. Shoot. Survive. Become a legend.",
+      "coins": "0",
+      "rank": "1",
+      "best": "0",
+      "heroName": "Classic",
+      "heroBest": "How far can you run?",
+      "bigPlay": "\u25b6 RUN NOW",
+      "bigLevel": "\ud83d\uddfa\ufe0f LEVEL 1",
+      "gift": "\ud83c\udf81 Claim daily gift: +50 coins",
+      "easyChecked": false,
+      "cards": [
+        "PLAY | Endless runner adventure",
+        "LEVELS | 1000 levels, stars and bosses",
+        "TIME TRIAL | Score as much as possible in 60 seconds",
+        "COIN RUSH | Collect as many coins as you can",
+        "SURVIVAL | Difficulty rises over time",
+        "BOSS RUSH | Face a series of bosses",
+        "HIGH SCORES | Your top performances",
+        "DOG COLLECTION | Unlock dogs and abilities",
+        "OUTFITS | Hats, shades and capes",
+        "WORLDS | Choose your environment",
+        "SHOP & UPGRADES | Spend coins on upgrades",
+        "MISSIONS | Daily challenges and achievements",
+        "STATISTICS | Review your progress",
+        "SETTINGS | Sound, controls and graphics"
+      ],
+      "previewCanvases": 1,
+      "rootClasses": "",
+      "jsErrors": 0
+    },
+    "game/every-page-opens-and-returns-home": {
+      "levels": {
+        "visible": true,
+        "heading": "\ud83d\uddfa\ufe0f LEVELS",
+        "homeHidden": true,
+        "items": 20,
+        "text": "\ud83d\uddfa\ufe0f LEVELS\u2190 HOME0 / 1000 levels finished \u00b7 \u2605 0One life per run. Collect 30% of the coins for 2 stars, 60% for 3.Chapter 1 / 100: Green Woods\u25c0 PrevMy levelNext \u25b6Go\ud83c\udf32Level 1Warm-up\u2606\u2606\u2606Play\ud83d\udd12Level 2Coin Feast\u2606\u2606\u2606Locked\ud83d\udd12Level 3Bird Storm\u2606\u2606\u2606Locked\ud83d\udd12Level 4Obstacle Course\u2606\u2606\u2606Locked\ud83d\udd12Level 5\ud83d\udc79 Boss Fight\u2606\u2606\u2606Locked\ud83d\udd12Level 6Sprint\u2606\u2606\u2606Locked\ud83d\udd12Level 7Mixed Run\u2606\u2606\u2606Locked\ud83d\udd12Level 8Marathon\u2606\u2606\u2606Locked\ud83d\udd12Level 9Expert Run\u2606\u2606\u2606Locked\ud83d\udd12Level 10\ud83d\udc79 Chapter Boss\u2606\u2606\u2606Locked",
+        "backToHome": true
+      },
+      "scores": {
+        "visible": true,
+        "heading": "\ud83c\udfc6 HIGH SCORES",
+        "homeHidden": true,
+        "items": 1,
+        "text": "\ud83c\udfc6 HIGH SCORES\u2190 HOMENo scores yet \u2014 play your first run!",
+        "backToHome": true
+      },
+      "dogs": {
+        "visible": true,
+        "heading": "\ud83d\udc15 DOG COLLECTION",
+        "homeHidden": true,
+        "items": 16,
+        "text": "\ud83d\udc15 DOG COLLECTION\u2190 HOMECoins: \ud83e\ude99 0NEW PACKDalmatianCombos last longer150 coinsUnlockNEW PACKCorgiSmaller hitbox260 coinsUnlockNEW PACKPoodleOne extra air jump380 coinsUnlockNEW PACKPirateTreasure chests pay double450 coinsUnlockNEW PACKAstroFloats down slowly600 coinsUnlockNEW PACKZombieFinds treasure chests more often750 coinsUnlockNEW PACKRainbowPower-ups last 50% longer900 coinsUnlockNEW PACKDragon PupShots pierce through enemies1500 coinsUnlockClassicBalanced runner0 coinsSelectedNinjaLonger air dash100 coinsUnlockRobotFaster shooting220 coinsUnlockFireExtra combo points350 coinsUnlockPoliceCoin magnet for the first 15 seconds500 coinsUnlockHuskyStarts each run with a shield600 coinsUnlo",
+        "backToHome": true
+      },
+      "style": {
+        "visible": true,
+        "heading": "\ud83d\udc51 OUTFITS",
+        "homeHidden": true,
+        "items": 6,
+        "text": "\ud83d\udc51 OUTFITS\u2190 HOMECoins: \ud83e\ude99 0\ud83d\udeabNo outfitOwnedWearing\ud83e\udde2Red cap80 coinsBuy\ud83e\udd73Party hat120 coinsBuy\ud83d\udd76\ufe0fCool shades150 coinsBuy\ud83e\uddb8Hero cape250 coinsBuy\ud83d\udc51Royal crown400 coinsBuy",
+        "backToHome": true
+      },
+      "worlds": {
+        "visible": true,
+        "heading": "\ud83c\udf0d WORLDS",
+        "homeHidden": true,
+        "items": 8,
+        "text": "\ud83c\udf0d WORLDS\u2190 HOMEChoose the world used in your next run.\ud83c\udfd6\ufe0fBeachChoose this worldSelect\ud83c\udf6dCandy LandChoose this worldSelect\ud83c\udf32ForestCurrently selectedSelected\ud83c\udfdc\ufe0fDesertChoose this worldSelect\ud83c\udfd9\ufe0fCityChoose this worldSelect\u2744\ufe0fSnowChoose this worldSelect\ud83c\udf0bVolcanoChoose this worldSelect\ud83d\ude80SpaceChoose this worldSelect",
+        "backToHome": true
+      },
+      "shop": {
+        "visible": true,
+        "heading": "\ud83d\uded2 SHOP & UPGRADES",
+        "homeHidden": true,
+        "items": 4,
+        "text": "\ud83d\uded2 SHOP & UPGRADES\u2190 HOMECoins: \ud83e\ude99 0\ud83e\uddf2Coin magnetCoins are attracted from farther away.Level 0 \u00b7 180 coinsUpgrade\ud83d\udcb0Coin bonusEarn an extra coin for each pickup.Level 0 \u00b7 300 coinsUpgrade\ud83d\udd2bRapid fireShoot more frequently.Level 0 \u00b7 260 coinsUpgrade\ud83d\udca8Dash trainingMake your air dash last longer.Level 0 \u00b7 220 coinsUpgrade",
+        "backToHome": true
+      },
+      "missions": {
+        "visible": true,
+        "heading": "\ud83c\udfaf MISSIONS & ACHIEVEMENTS",
+        "homeHidden": true,
+        "items": 6,
+        "text": "\ud83c\udfaf MISSIONS & ACHIEVEMENTS\u2190 HOMEActive missionsFinish one and a bigger one takes its place.Defeat 6 flying enemies \u2014 0 / 6 \u00b7 \ud83e\ude99 40Use Super Bark (\u00d72) \u2014 0 / 2 \u00b7 \ud83e\ude99 40Start Fever (\u00d71) \u2014 0 / 1 \u00b7 \ud83e\ude99 40Daily challengeReach 600 score0 / 600 \u2014 reward: 100 coinsAchievements\ud83d\udd12 First steps \u2014 Play your first game\ud83d\udd12 Rising star \u2014 Reach 1,000 score in one run\ud83d\udd12 Bird hunter \u2014 Defeat 25 enemies total\ud83d\udd12 Treasure hunter \u2014 Collect 100 coins total\ud83d\udd12 Boss breaker \u2014 Defeat a boss\ud83d\udd12 Marathon runner \u2014 Travel 10,000 distance\ud83d\udd12 Big voice \u2014 Use Super Bark\ud83d\udd12 Star collector \u2014 Earn 15 level stars\ud83d\udd12 Champion \u2014 Complete all 1000 levels\ud83d\udd12 Century \u2014 Finish 100 levels\ud83d\udd12 Halfway hero \u2014 Finish 500 levels",
+        "backToHome": true
+      },
+      "stats": {
+        "visible": true,
+        "heading": "\ud83d\udcca STATISTICS",
+        "homeHidden": true,
+        "items": 7,
+        "text": "\ud83d\udcca STATISTICS\u2190 HOMELongest run: 0 mRuns played: 0Best score: 0Total kills: 0Total coins collected: 0Total distance: 0Total play time: 0 secondsLast run replayA visual ghost of your previous run is shown during the next game when replay data is available.",
+        "backToHome": true
+      },
+      "settings": {
+        "visible": true,
+        "heading": "\u2699\ufe0f SETTINGS",
+        "homeHidden": true,
+        "items": 6,
+        "text": "\u2699\ufe0f SETTINGS\u2190 HOME Music Sound effectsGame speed Reduce screen shake and particles 3D graphics (turn off if your phone is slow)Camera Behind the dog (3 lanes)Side viewSAVE SETTINGS",
+        "backToHome": true
+      },
+      "jsErrors": 0
+    },
+    "game/every-mode-starts": {
+      "classic": {
+        "gamePage": true,
+        "mode": "CLASSIC",
+        "distanceShown": true
+      },
+      "time": {
+        "gamePage": true,
+        "mode": "TIME",
+        "distanceShown": true
+      },
+      "coin": {
+        "gamePage": true,
+        "mode": "COIN",
+        "distanceShown": true
+      },
+      "survival": {
+        "gamePage": true,
+        "mode": "SURVIVAL",
+        "distanceShown": true
+      },
+      "boss": {
+        "gamePage": true,
+        "mode": "BOSS",
+        "distanceShown": true
+      },
+      "level1": {
+        "gamePage": true,
+        "mode": "LEVEL"
+      },
+      "bigPlay": {
+        "mode": "CLASSIC"
+      },
+      "controls": [
+        "\u25c0",
+        "\u25b6",
+        "\u25bc SLIDE",
+        "JUMP",
+        "SLIDE [hidden]",
+        "SHOOT",
+        "AIR DASH [hidden]",
+        "\ud83d\udce3 0%"
+      ],
+      "jsErrors": 0
+    },
+    "game/gameplay-run-jump-pause-reset": {
+      "scoreIncreases": true,
+      "webglCanvasVisible": true,
+      "gameCanvasSize": "1100x420",
+      "rootClassesWhileRunning": "playing back3d",
+      "pauseFreezesScore": true,
+      "resumeAdvances": true,
+      "scoreAfterReset": "0",
+      "jsErrors": 0
+    },
+    "game/save-roundtrip-and-keys": {
+      "coinsAfterGift": "50",
+      "giftAfter": "\ud83c\udf81 Gift claimed \u00b7 1-day streak",
+      "saveTopLevelKeys": [
+        "achievements",
+        "bestM",
+        "coins",
+        "daily",
+        "dog",
+        "gift",
+        "hat",
+        "hats",
+        "lastReplay",
+        "levels",
+        "quests",
+        "scores",
+        "settings",
+        "stats",
+        "unlocked",
+        "upgrades",
+        "world",
+        "xp"
+      ],
+      "saveCoins": 50,
+      "saveSettings": {
+        "view": "side",
+        "flat": true,
+        "easy": false,
+        "music": false,
+        "sfx": true,
+        "speed": 5,
+        "reducedMotion": true
+      },
+      "localStorageKeys": [
+        "dogRunnerUltimate_v1"
+      ],
+      "coinsAfterReload": "50",
+      "settingsAfterReload": {
+        "music": false,
+        "sfx": true,
+        "reduced": true,
+        "threeD": false,
+        "view": "side"
+      },
+      "jsErrors": 0
+    },
+    "game/existing-save-fixture-loads": {
+      "coins": "50",
+      "rank": "1",
+      "gift": "\ud83c\udf81 Gift claimed \u00b7 1-day streak",
+      "stored": 50,
+      "settings": {
+        "music": false,
+        "sfx": true,
+        "reduced": true,
+        "threeD": false,
+        "view": "side"
+      },
+      "runsWithSavedSettings": {
+        "sideViewNoBack3d": true,
+        "webglVisible": false,
+        "gamePage": true
+      },
+      "jsErrors": 0
+    },
+    "game/3d-view-defaults": {
+      "rootClasses": "playing back3d",
+      "webglVisible": true,
+      "gameClass": "three",
+      "laneButtonsVisible": [
+        "block",
+        "block",
+        "block"
+      ],
+      "jsErrors": 0
+    },
+    "mobile/layout-and-touch-game": {
+      "feedNoHScroll": true,
+      "navLinks": 5,
+      "categoriesHidden": true,
+      "hubNoHScroll": true,
+      "homeNoHScroll": true,
+      "touchClass": true,
+      "playing": {
+        "position": "fixed",
+        "rect": [
+          390,
+          844
+        ],
+        "bodyLocked": true,
+        "zIndex": "2000",
+        "shootVisible": true,
+        "rootClasses": "touch easy playing back3d"
+      },
+      "landscape": [
+        844,
+        390
+      ],
+      "jsErrors": 0
+    },
+    "hygiene/localStorage-keys-inventory": {
+      "keys": [
+        "dogRunnerUltimate_v1",
+        "nexusBookmarks",
+        "nexusComments",
+        "nexusLikes"
+      ],
+      "sessionKeys": [],
+      "jsErrors": 0
+    },
+    "hygiene/window-globals (soft: expected to change as code is modularised)": {
+      "addedGlobals": [
+        "NexusGames",
+        "closeGame",
+        "createStory",
+        "displayNews",
+        "displayNextBatch",
+        "escapeHTML",
+        "fetchAllNews",
+        "fetchGDELT",
+        "fetchHackerNews",
+        "fetchRSS",
+        "fetchWithTimeout",
+        "getBookmarks",
+        "getData",
+        "getSafeURL",
+        "getTimeAgo",
+        "leaveGames",
+        "loadNews",
+        "openGame",
+        "removeDuplicates",
+        "renderCurrentFeed",
+        "renderGamesHub",
+        "setActiveNav",
+        "setData",
+        "showGames",
+        "updateLoadMoreButton"
+      ]
+    },
+    "visual/desktop-news-views": {
+      "desktop-feed-home": "match",
+      "desktop-feed-trending": "match",
+      "desktop-feed-bookmarks": "match",
+      "desktop-feed-comments-open": "match"
+    },
+    "visual/desktop-games": {
+      "desktop-games-hub": "match",
+      "desktop-game-home": "match",
+      "desktop-game-page-levels": "match",
+      "desktop-game-page-scores": "match",
+      "desktop-game-page-dogs": "match",
+      "desktop-game-page-style": "match",
+      "desktop-game-page-worlds": "match",
+      "desktop-game-page-shop": "match",
+      "desktop-game-page-missions": "match",
+      "desktop-game-page-stats": "match",
+      "desktop-game-page-settings": "match"
+    },
+    "visual/mobile": {
+      "mobile-feed-home": "match",
+      "mobile-games-hub": "match",
+      "mobile-game-home": "match"
+    }
+  }
+}

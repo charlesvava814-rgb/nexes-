@@ -1,0 +1,187 @@
+/* GAMES SECTION */
+
+#games-view {
+    display: none;
+}
+
+.feed.in-games #games-view {
+    display: block;
+}
+
+.feed.in-games .welcome,
+.feed.in-games .feed-heading,
+.feed.in-games .mode-bar,
+.feed.in-games .personal-summary,
+.feed.in-games .interest-panel,
+.feed.in-games #news-feed {
+    display: none !important;
+}
+
+.games-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.games-heading h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.games-heading span {
+    color: var(--purple);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 15px;
+}
+
+.game-tile {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.game-tile:hover {
+    transform: translateY(-2px);
+    border-color: #354b6c;
+    background: #121c2b;
+}
+
+.game-thumb {
+    position: relative;
+    display: grid;
+    place-items: center;
+    height: 150px;
+    font-size: 66px;
+    background:
+        radial-gradient(ellipse at 80% 0%, #a17aff55 0%, transparent 55%),
+        linear-gradient(135deg, #1d3a6e, #3b2268);
+    border-bottom: 1px solid var(--border);
+}
+
+.game-thumb::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 34px;
+    background: repeating-linear-gradient(
+        90deg,
+        #42d9a033 0 38px,
+        transparent 38px 76px
+    );
+    border-top: 1px solid #42d9a055;
+}
+
+.game-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 19px 20px 20px;
+    flex: 1;
+}
+
+.game-info h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+}
+
+.game-info p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.game-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.game-tags span {
+    color: var(--blue);
+    background: #5795ff14;
+    border: 1px solid #5795ff30;
+    border-radius: 20px;
+    padding: 3px 10px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.game-btn {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 14px;
+    min-height: 40px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+    transition: all 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.game-btn:hover {
+    color: white;
+    background: var(--surface-raised);
+    border-color: var(--border-light);
+}
+
+.game-btn.primary {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: white;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+.game-btn.primary:hover {
+    background: #6ea3ff;
+    border-color: #6ea3ff;
+}
+
+/* Game stage: toolbar + the embedded game */
+
+.game-toolbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.game-toolbar .game-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Frame around the embedded game */
+#dogRunner {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+/* While a touch device is playing, the page behind the full-screen game must not scroll */
+body.dr-lock {
+    overflow: hidden;
+}
+
